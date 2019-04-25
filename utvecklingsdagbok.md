@@ -7,5 +7,8 @@ allmän brainstorm, kollade på lite hemsidor, ska göra om mitt cv till en hems
 En meme sida om Göteborg i stil med instagramkontot "memes of Malmö", en blandning mellan den och 9gag
 *Vad gick bra: Lyckades fixa top samt början på griddet, hade kunnat börja med bilderna. Nästa gång ska jag fixa klart topbaren och påbörja arbetet med flödet
 
+##25 april##
+fixade grid, centrerade bilderna. hann inte med så mycket som jag hade velat men nästa gång ska jag fixa klart gridden och förminska bilden med 20% samt lägga till en textruta ovanför med tjock text
+
 MÅL* 
 sidan ska vara stor och inkludera mycket
